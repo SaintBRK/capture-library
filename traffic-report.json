@@ -1,0 +1,108 @@
+{
+  "totalPackets": 20,
+  "durationSec": 62.76339387893677,
+  "protocols": {
+    "TCP": 17,
+    "HTTP": 3
+  },
+  "services": {},
+  "topDomains": [
+    "example.com (3)"
+  ],
+  "topConversations": [
+    "2x 104.20.34.220:80 -> 172.31.142.212:48028 (TCP)",
+    "2x 172.31.142.212:48028 -> 104.20.34.220:80 (TCP)",
+    "1x 104.20.34.220:80 -> 172.31.142.212:47956 (TCP)",
+    "1x 104.20.34.220:80 -> 172.31.142.212:47976 (TCP)",
+    "1x 104.20.34.220:80 -> 172.31.142.212:48100 (TCP)"
+  ],
+  "tcpFlagStats": {
+    "ACK": 19,
+    "SYN": 5
+  },
+  "dataVolumeBytes": 2460,
+  "samplePackets": [
+    {
+      "timestamp": 1765935210.293877,
+      "srcIp": "104.20.34.220",
+      "dstIp": "172.31.142.212",
+      "protocol": "TCP",
+      "srcPort": 80,
+      "dstPort": 47956,
+      "lengthBytes": 66,
+      "tcpFlags": [
+        "ACK"
+      ],
+      "service": null,
+      "domain": null,
+      "urlPath": null,
+      "payloadPreviewHex": null
+    },
+    {
+      "timestamp": 1765935210.295911,
+      "srcIp": "104.20.34.220",
+      "dstIp": "172.31.142.212",
+      "protocol": "TCP",
+      "srcPort": 80,
+      "dstPort": 47976,
+      "lengthBytes": 66,
+      "tcpFlags": [
+        "ACK"
+      ],
+      "service": null,
+      "domain": null,
+      "urlPath": null,
+      "payloadPreviewHex": null
+    },
+    {
+      "timestamp": 1765935210.297052,
+      "srcIp": "104.20.34.220",
+      "dstIp": "172.31.142.212",
+      "protocol": "TCP",
+      "srcPort": 80,
+      "dstPort": 48100,
+      "lengthBytes": 74,
+      "tcpFlags": [
+        "SYN",
+        "ACK"
+      ],
+      "service": null,
+      "domain": null,
+      "urlPath": null,
+      "payloadPreviewHex": null
+    },
+    {
+      "timestamp": 1765935210.297054,
+      "srcIp": "104.20.34.220",
+      "dstIp": "172.31.142.212",
+      "protocol": "TCP",
+      "srcPort": 80,
+      "dstPort": 48114,
+      "lengthBytes": 74,
+      "tcpFlags": [
+        "SYN",
+        "ACK"
+      ],
+      "service": null,
+      "domain": null,
+      "urlPath": null,
+      "payloadPreviewHex": null
+    },
+    {
+      "timestamp": 1765935210.297087,
+      "srcIp": "172.31.142.212",
+      "dstIp": "104.20.34.220",
+      "protocol": "TCP",
+      "srcPort": 48114,
+      "dstPort": 80,
+      "lengthBytes": 66,
+      "tcpFlags": [
+        "ACK"
+      ],
+      "service": null,
+      "domain": null,
+      "urlPath": null,
+      "payloadPreviewHex": null
+    }
+  ]
+}
